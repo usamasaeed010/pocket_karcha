@@ -1,4 +1,4 @@
-<img src="assets/images/app_icon.png" width="112" alt="Pocket Karcha app icon">
+<img src="docs/icon.png" width="112" alt="Pocket Karcha app icon">
 
 # Pocket Karcha
 
